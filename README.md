@@ -1,6 +1,10 @@
 # Héctor Meneses
 
+<img src="images/companion.png" alt="My coding companion, Claude, as a little block creature" width="120" align="right">
+
 Cloud Operations Lead for a discrete manufacturing company. Outside work I build the tools I want for the things I enjoy: drawing in Krita, living in the terminal, and streaming. If something takes me hours by hand, I'd rather write the tool once.
+
+I build them with my coding companion, Claude (on the right).
 
 ### 🖌️ Krita
 
