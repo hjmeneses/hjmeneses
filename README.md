@@ -24,10 +24,15 @@ I build them with my coding companion, Claude (on the right).
 ### 🎬 OBS Studio
 
 Native plugins: [Shader Dock](https://github.com/hjmeneses/shader-dock) ·
+[SVG Vector](https://github.com/hjmeneses/svg-vector) ·
 [Light Trace](https://github.com/hjmeneses/light-trace) ·
 [3D Effect 2](https://github.com/hjmeneses/obs-3d-effect) ·
+[Device Switcher](https://github.com/hjmeneses/obs-device-switcher) ·
 [PSX Fire](https://github.com/hjmeneses/psx-fire) ·
 [Squircle](https://github.com/hjmeneses/obs-squircle)
+
+Web docks & editors: [MDFX Editor](https://github.com/hjmeneses/obs-markdown-fx) ·
+[Shader Dock (browser)](https://github.com/hjmeneses/obs-shader-dock)
 
 Shaders: [Retro TV](https://github.com/hjmeneses/obs-retro-tv) ·
 [Modern TV](https://github.com/hjmeneses/obs-modern-tv) ·
