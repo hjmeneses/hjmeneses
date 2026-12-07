@@ -25,16 +25,21 @@ It might not seem correct for some to use coding tools like clude or codex, but 
 
 ### 🎬 OBS Studio
 
-Native plugins: [Shader Dock](https://github.com/hjmeneses/shader-dock) ·
-[SVG Vector](https://github.com/hjmeneses/svg-vector) ·
+Native plugins: [Markdown FX](https://github.com/hjmeneses/markdown-fx) ·
+[Shader Dock](https://github.com/hjmeneses/shader-dock) ·
+[Scene Explorer](https://github.com/hjmeneses/scene-explorer) ·
+[Live Glass](https://github.com/hjmeneses/live-glass) ·
+[JJAnamorphic Lens](https://github.com/hjmeneses/jjanamorphic-lens) ·
 [Light Trace](https://github.com/hjmeneses/light-trace) ·
+[SVG Vector](https://github.com/hjmeneses/svg-vector) ·
 [3D Effect 2](https://github.com/hjmeneses/obs-3d-effect) ·
 [Device Switcher](https://github.com/hjmeneses/obs-device-switcher) ·
 [PSX Fire](https://github.com/hjmeneses/psx-fire) ·
-[Squircle](https://github.com/hjmeneses/obs-squircle)
+[Squircle](https://github.com/hjmeneses/obs-squircle) ·
+[K2I Voice Box](https://github.com/hjmeneses/k2i-voicebox)
 
-Web docks & editors: [MDFX Editor](https://github.com/hjmeneses/obs-markdown-fx) ·
-[Shader Dock (browser)](https://github.com/hjmeneses/obs-shader-dock)
+Web docks & editors: [Shader Dock (browser)](https://github.com/hjmeneses/obs-shader-dock) ·
+[MDFX Editor](https://github.com/hjmeneses/obs-markdown-fx) (the first, HTML version of Markdown FX)
 
 Shaders: [Retro TV](https://github.com/hjmeneses/obs-retro-tv) ·
 [Modern TV](https://github.com/hjmeneses/obs-modern-tv) ·
@@ -43,4 +48,4 @@ Shaders: [Retro TV](https://github.com/hjmeneses/obs-retro-tv) ·
 [KR36](https://github.com/hjmeneses/obs-kr36) ·
 [Honeycomb](https://github.com/hjmeneses/shadertastic-honeycomb)
 
-Everything ships in English and Spanish.
+The OBS and Krita projects are documented in English and Spanish.
