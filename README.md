@@ -2,11 +2,11 @@
 
 <img src="images/companion.png" alt="My coding companion, Claude, as a little block creature" width="120" align="right">
 
-Cloud Operations Lead for one of the biggest automotive company in the world (I'd love bugs). Outside work I build the tools I want for the things I enjoy: drawing in Krita, living in the terminal, and streaming. If something takes me hours by hand, I'd rather write the tool once.
+Cloud Operations Lead for one of the biggest automotive companies in the world (I'd love bugs). Outside work I build the tools I want for the things I enjoy: drawing in Krita, living in the terminal, and streaming. If something takes me hours by hand, I'd rather write the tool once.
 
 I build them with my coding companion, Claude (on the right).
 
-It might not seem correct for some to use coding tools like clude or codex, but i found it to be a great asset to unleash creativity, i started coding at the age of nine in a commodore 64, I understand the importance of undertand what yo do or what you offer.
+It might not seem right to some to use coding tools like Claude or Codex, but I've found them a great asset to unleash creativity. I started coding at the age of nine on a Commodore 64, and I understand the importance of understanding what you do and what you offer.
 
 ### 🖌️ Krita
 
