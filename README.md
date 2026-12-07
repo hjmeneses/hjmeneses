@@ -6,7 +6,7 @@ Cloud Operations Lead for one of the biggest automotive company in the world (I'
 
 I build them with my coding companion, Claude (on the right).
 
-It might nos seems correct for some to use coding tools like clude or codex, but i found it to be a great asset co unleash creativity, i started coding at the age of nine in a commodore 64, I understand the importance of undertand what yo do or what you offer.
+It might not seem correct for some to use coding tools like clude or codex, but i found it to be a great asset to unleash creativity, i started coding at the age of nine in a commodore 64, I understand the importance of undertand what yo do or what you offer.
 
 ### 🖌️ Krita
 
