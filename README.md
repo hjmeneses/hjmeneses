@@ -36,6 +36,7 @@ Native plugins: [Markdown FX](https://github.com/hjmeneses/markdown-fx) ·
 [Device Switcher](https://github.com/hjmeneses/obs-device-switcher) ·
 [PSX Fire](https://github.com/hjmeneses/psx-fire) ·
 [Squircle](https://github.com/hjmeneses/schnusky-squircle) ·
+[Schnusky Loupe](https://github.com/hjmeneses/schnusky-loupe) ·
 [K2I Voice Box](https://github.com/hjmeneses/k2i-voicebox)
 
 Web docks & editors: [Shader Dock (browser)](https://github.com/hjmeneses/schnusky-shader-dock) ·
